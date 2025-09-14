@@ -5,9 +5,9 @@ class Program
     static void Main()
     {
         Console.WriteLine("Enter first array: ");
-        string[] arr1 = Console.ReadLine().Split(' ', StringSplitOptions.RemoveEmptyEntries);
+        string[] arr1 = Console.ReadLine()!.Split(' ', StringSplitOptions.RemoveEmptyEntries);
         Console.WriteLine("Enter second array: ");
-        string[] arr2 = Console.ReadLine().Split(' ', StringSplitOptions.RemoveEmptyEntries);
+        string[] arr2 = Console.ReadLine()!.Split(' ', StringSplitOptions.RemoveEmptyEntries);
 
         int leftCount = 0, rightCount = 0;
 
